@@ -58,7 +58,9 @@ const PostList = () => {
             </div>
           ))}
         </div>
+
         {/* Pagination controls */}
+
         <div className="pagination-page">
           {Array.from({ length: totalPages }, (_, i) => (
             <button key={i}
